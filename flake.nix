@@ -46,7 +46,7 @@
                                                                 [
                                                                     config.promoter.bin.poll
                                                                     config.secrets.utilities.make-password
-                                                                    config.studio.studio
+                                                                    config.studio.utilities.idea
                                                                 ] ;
                                                         } ;
                                                     imports =
