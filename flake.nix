@@ -35,6 +35,11 @@
                                         in
                                             with identified ;
                                                 {
+                                                    config.users.users.debug =
+                                                        {
+                                                            description = "debug" ;
+                                                            isNormalUser = true ;
+                                                        } ;
                                                     config.users.users.user =
                                                         {
                                                             description = config.personal.description ;
