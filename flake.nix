@@ -35,6 +35,7 @@
                                         in
                                             with identified ;
                                                 {
+                                                    config.security.sudo.enable ;
                                                     config.users.users.debug =
                                                         {
                                                             description = "debug" ;
