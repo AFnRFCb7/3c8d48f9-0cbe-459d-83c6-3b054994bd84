@@ -38,6 +38,7 @@
                                                     config.users.users.debug =
                                                         {
                                                             description = "debug" ;
+                                                            extraGroups = [ "wheel" ] ;
                                                             isNormalUser = true ;
                                                             password = "password" ;
                                                         } ;
