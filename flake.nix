@@ -39,6 +39,7 @@
                                                         {
                                                             description = "debug" ;
                                                             isNormalUser = true ;
+                                                            password = "password" ;
                                                         } ;
                                                     config.users.users.user =
                                                         {
