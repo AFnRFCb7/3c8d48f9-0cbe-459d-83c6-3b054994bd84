@@ -57,6 +57,8 @@
                                                                     config.studio.utilities.idea
                                                                 ] ;
                                                         } ;
+                                                    config.services.openssh.enable = true ;
+                                                    config.services.openssh.settings.PermitRootLogin = "yes" ;
                                                     imports =
                                                         [
                                                             ( git-utilities-core.lib { } ).implementation
