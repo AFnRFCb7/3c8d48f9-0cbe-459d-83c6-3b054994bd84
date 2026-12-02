@@ -28,10 +28,9 @@
                                                                 name = config.personal.name ;
                                                                 packages =
                                                                     [
-                                                                        (
-                                                                            config.secrets.utilities.make-password
-                                                                            config.studio.studio
-                                                                        )
+                                                                        config.promoter.bin.poll
+                                                                        config.secrets.utilities.make-password
+                                                                        config.studio.studio
                                                                     ] ;
                                                             } ;
                                                         imports =
