@@ -39,7 +39,7 @@
                                                         {
                                                             description = config.personal.description ;
                                                             extraGroups = [ "wheel" ] ;
-                                                            hashedPasswordFile = config.personal.hashedPasswordFile ;
+                                                            hashedPasswordFile = config.personal.hashed-password-file ;
                                                             isNormalUser = true ;
                                                             name = config.personal.name ;
                                                             packages =
