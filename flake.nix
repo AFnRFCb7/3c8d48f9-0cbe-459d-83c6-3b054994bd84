@@ -11,46 +11,62 @@
             {
                 lib =
                     { input ? x : x , output ? x : x } :
-                            let
-                                implementation =
-                                    { lib , ... } @module :
-                                        let
-                                            identified = input module ;
-                                            in
-                                                with identified ;
-                                                    {
-                                                        config.users.user.user =
-                                                            {
-                                                                description = config.personal.description ;
-                                                                extraGroups = [ "wheel" ] ;
-                                                                hashedPasswordFile = config.personal.hashedPasswordFile ;
-                                                                isNormalUser = true ;
-                                                                name = config.personal.name ;
-                                                                packages =
-                                                                    [
-                                                                        config.promoter.bin.poll
-                                                                        config.secrets.utilities.make-password
-                                                                        config.studio.studio
-                                                                    ] ;
-                                                            } ;
-                                                        imports =
-                                                            [
-                                                                ( git-utilities-core.lib { } ).implementation
-                                                                ( promoter-core.lib { } ).implementation
-                                                                ( secrets-core.lib { } ).implementation
-                                                                ( studio-core.lib { } ).implementation
-                                                            ] ;
-                                                        options.personal =
-                                                            {
-                                                                description = lib.mkOption { type = lib.types.str ; } ;
-                                                                name = lib.mkOption { type = lib.types.str ; } ;
-                                                                hashed-password-file = lib.mkOption { default = config.secrets.files.password ; type = lib.types.str ; } ;
-                                                            } ;
-                                                    } ;
+                        let
+                            check =
+                                system : runNixosTest : { pass } :
+                                    runNixosTest
+                                        {
+                                            name = "personal-machine" ;
+                                            nodes.client = { ... } : { } ;
+                                            testScript =
+                                                if pass then
+                                                    ''
+                                                        client.wait_for_unit("multi-user.target")
+                                                    ''
+                                                else
+                                                    ''
+                                                        assert False, "Intentional test failure"
+                                                    '' ;
+                                        } ;
+                            implementation =
+                                { lib , ... } @module :
+                                    let
+                                        identified = input module ;
+                                        in
+                                            with identified ;
+                                                {
+                                                    config.users.user.user =
+                                                        {
+                                                            description = config.personal.description ;
+                                                            extraGroups = [ "wheel" ] ;
+                                                            hashedPasswordFile = config.personal.hashedPasswordFile ;
+                                                            isNormalUser = true ;
+                                                            name = config.personal.name ;
+                                                            packages =
+                                                                [
+                                                                    config.promoter.bin.poll
+                                                                    config.secrets.utilities.make-password
+                                                                    config.studio.studio
+                                                                ] ;
+                                                        } ;
+                                                    imports =
+                                                        [
+                                                            ( git-utilities-core.lib { } ).implementation
+                                                            ( promoter-core.lib { } ).implementation
+                                                            ( secrets-core.lib { } ).implementation
+                                                            ( studio-core.lib { } ).implementation
+                                                        ] ;
+                                                    options.personal =
+                                                        {
+                                                            description = lib.mkOption { type = lib.types.str ; } ;
+                                                            name = lib.mkOption { type = lib.types.str ; } ;
+                                                            hashed-password-file = lib.mkOption { default = config.secrets.files.password ; type = lib.types.str ; } ;
+                                                        } ;
+                                                } ;
                                 in
                                     {
                                         check = check ;
-                                        checks = checks ;
+                                        checks = system : runNixosTest : { } ;
                                         implementation = output implementation ;
                                     } ;
                         } ;
