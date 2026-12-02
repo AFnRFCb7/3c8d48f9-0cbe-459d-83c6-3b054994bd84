@@ -59,6 +59,7 @@
                                                     options.personal =
                                                         {
                                                             description = lib.mkOption { type = lib.types.str ; } ;
+                                                            email = lib.mkOption { type = lib.types.str ; } ;
                                                             name = lib.mkOption { type = lib.types.str ; } ;
                                                             hashed-password-file = lib.mkOption { default = config.secrets.files.password ; type = lib.types.str ; } ;
                                                         } ;
