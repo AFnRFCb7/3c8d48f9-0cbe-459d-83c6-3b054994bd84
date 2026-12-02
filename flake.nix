@@ -35,7 +35,7 @@
                                         in
                                             with identified ;
                                                 {
-                                                    config.users.user.user =
+                                                    config.users.users.user =
                                                         {
                                                             description = config.personal.description ;
                                                             extraGroups = [ "wheel" ] ;
