@@ -35,30 +35,96 @@
                                         in
                                             with identified ;
                                                 {
-                                                    config.security.sudo.enable = true ;
-                                                    config.users.users.debug =
+                                                    config =
                                                         {
-                                                            description = "debug" ;
-                                                            extraGroups = [ "wheel" ] ;
-                                                            isNormalUser = true ;
-                                                            password = "password" ;
+                                                            security.sudo.enable = true ;
+                                                            services =
+                                                                {
+                                                                    atd.enable = true ;
+                                                                    blueman.enable = true ;
+                                                                    dbus.packages = [ pkgs.gcr ] ;
+                                                                    openssh =
+                                                                        {
+                                                                            enable = true ;
+                                                                        } ;
+                                                                    pcscd.enable = true ;
+                                                                    pipewire =
+                                                                        {
+                                                                            alsa =
+                                                                                {
+                                                                                    enable = true ;
+                                                                                    support32Bit = true ;
+                                                                                } ;
+                                                                            enable = true ;
+                                                                            pulse.enable = true ;
+                                                                        };
+                                                                    printing.enable = true ;
+                                                                    redis.enable = true ;
+                                                                    tlp =
+                                                                        {
+                                                                            enable = true;
+                                                                            settings =
+                                                                                {
+                                                                                    START_CHARGE_THRESH_BAT0 = 40 ;
+                                                                                    STOP_CHARGE_THRESH_BAT0 = 80 ;
+                                                                                } ;
+                                                                        } ;
+                                                                    xserver =
+                                                                        {
+                                                                            desktopManager =
+                                                                                {
+                                                                                    xfce.enable = true;
+                                                                                    xterm.enable = false;
+                                                                                }   ;
+                                                                            displayManager =
+                                                                                {
+                                                                                    defaultSession = "none+i3" ;
+                                                                                    lightdm.enable = true ;
+                                                                                } ;
+                                                                            enable = true ;
+                                                                            layout = "us" ;
+                                                                            libinput =
+                                                                                {
+                                                                                    enable = true ;
+                                                                                    touchpad =
+                                                                                        {
+                                                                                            horizontalScrolling = true ;
+                                                                                            scrollMethod = "twofinger" ;
+                                                                                        } ;
+                                                                                } ;
+                                                                            windowManager =
+                                                                                {
+                                                                                    fvwm2.gestures = true ;
+                                                                                    i3 =
+                                                                                        {
+                                                                                            enable = true ;
+                                                                                            extraPackages =
+                                                                                                [
+                                                                                                    pkgs.dmenu
+                                                                                                    pkgs.i3status
+                                                                                                    pkgs.i3lock
+                                                                                                    pkgs.i3blocks
+                                                                                                ] ;
+                                                                                        } ;
+                                                                                } ;
+                                                                            xkbVariant = "" ;
+                                                                        } ;
+                                                                } ;
+                                                            users.users.user =
+                                                                {
+                                                                    description = config.personal.description ;
+                                                                    extraGroups = [ "wheel" ] ;
+                                                                    hashedPasswordFile = config.personal.hashed-password-file ;
+                                                                    isNormalUser = true ;
+                                                                    name = config.personal.name ;
+                                                                    packages =
+                                                                        [
+                                                                            config.promoter.bin.poll
+                                                                            config.secrets.utilities.make-password
+                                                                            config.studio.utilities.idea
+                                                                        ] ;
+                                                                } ;
                                                         } ;
-                                                    config.users.users.user =
-                                                        {
-                                                            description = config.personal.description ;
-                                                            extraGroups = [ "wheel" ] ;
-                                                            hashedPasswordFile = config.personal.hashed-password-file ;
-                                                            isNormalUser = true ;
-                                                            name = config.personal.name ;
-                                                            packages =
-                                                                [
-                                                                    config.promoter.bin.poll
-                                                                    config.secrets.utilities.make-password
-                                                                    config.studio.utilities.idea
-                                                                ] ;
-                                                        } ;
-                                                    config.services.openssh.enable = true ;
-                                                    config.services.openssh.settings.PermitRootLogin = "yes" ;
                                                     imports =
                                                         [
                                                             ( git-utilities-core.lib { } ).implementation
