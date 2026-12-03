@@ -17,11 +17,11 @@
     },
     "promoter-core": {
       "locked": {
-        "lastModified": 1796316298,
-        "narHash": "sha256-Gpy+D68oLryfwKV7JR6WVBH2HwBS+QqdtGmvk75j+z4=",
+        "lastModified": 1796318112,
+        "narHash": "sha256-DHrzeaqSQ9I4CijrN8wZfEt1xmgQVznQH0sddsAKFfw=",
         "owner": "AFnRFCb7",
         "repo": "5ed1b239-ef69-406b-a793-03d07826b6a5",
-        "rev": "69913ebcc1fca7a82da5562d8587a72363b7b217",
+        "rev": "2021490ce0592e2d5b48872b69981d83a3ef4246",
         "type": "github"
       },
       "original": {
