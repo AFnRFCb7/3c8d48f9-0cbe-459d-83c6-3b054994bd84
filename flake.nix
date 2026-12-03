@@ -29,7 +29,7 @@
                                                     '' ;
                                         } ;
                             implementation =
-                                { lib , ... } @module :
+                                { lib , pkgs , ... } @module :
                                     let
                                         identified = input module ;
                                         in
