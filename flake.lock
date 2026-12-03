@@ -1,0 +1,74 @@
+{
+  "nodes": {
+    "git-utilities-core": {
+      "locked": {
+        "lastModified": 1796176839,
+        "narHash": "sha256-oKLZBXzIb3PdzMEtqzatp1hsDckB3uL0pb9Jz/Y37OY=",
+        "owner": "AFnRFCb7",
+        "repo": "ec2f1b01-983c-4310-b07a-e9c394a8f489",
+        "rev": "15dd3cd421bc25dfd7dd827f82d9acd080850ae0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "ec2f1b01-983c-4310-b07a-e9c394a8f489",
+        "type": "github"
+      }
+    },
+    "promoter-core": {
+      "locked": {
+        "lastModified": 1796316298,
+        "narHash": "sha256-Gpy+D68oLryfwKV7JR6WVBH2HwBS+QqdtGmvk75j+z4=",
+        "owner": "AFnRFCb7",
+        "repo": "5ed1b239-ef69-406b-a793-03d07826b6a5",
+        "rev": "69913ebcc1fca7a82da5562d8587a72363b7b217",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "5ed1b239-ef69-406b-a793-03d07826b6a5",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "git-utilities-core": "git-utilities-core",
+        "promoter-core": "promoter-core",
+        "secrets-core": "secrets-core",
+        "studio-core": "studio-core"
+      }
+    },
+    "secrets-core": {
+      "locked": {
+        "lastModified": 1796178857,
+        "narHash": "sha256-9uaCPGZYVBs+GbWCvLZFdVonqh1X40RmZTlxYwrwzJg=",
+        "owner": "AFnRFCb7",
+        "repo": "c7e8394b-2e6c-4a06-ac5f-2ca8ac045851",
+        "rev": "1b3b74924576942d064b294d3d4ab33a41c524f2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "c7e8394b-2e6c-4a06-ac5f-2ca8ac045851",
+        "type": "github"
+      }
+    },
+    "studio-core": {
+      "locked": {
+        "lastModified": 1796214072,
+        "narHash": "sha256-zdHowoyQHeMGFoN0gHFxD8n+L/aVs9C8Uct1vHmPku4=",
+        "owner": "AFnRFCb7",
+        "repo": "de0eafcd-800f-49c4-a867-19bf29a43f9a",
+        "rev": "30490a9609ede9114f3b08586f593d01359a80ed",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "de0eafcd-800f-49c4-a867-19bf29a43f9a",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
