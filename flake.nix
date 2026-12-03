@@ -122,6 +122,7 @@
                                                                             config.promoter.bin.poll
                                                                             config.secrets.utilities.make-password
                                                                             config.studio.utilities.idea
+                                                                            pkgs.git
                                                                         ] ;
                                                                 } ;
                                                         } ;
