@@ -37,6 +37,11 @@
                                                 {
                                                     config =
                                                         {
+                                                            networking.wireless =
+                                                                {
+                                                                    enable = true ;
+                                                                    networks = config.personal.wifi ;
+                                                                } ;
                                                             security.sudo.enable = true ;
                                                             services =
                                                                 {
@@ -139,6 +144,22 @@
                                                             email = lib.mkOption { type = lib.types.str ; } ;
                                                             name = lib.mkOption { type = lib.types.str ; } ;
                                                             hashed-password-file = lib.mkOption { default = config.secrets.files.password ; type = lib.types.str ; } ;
+                                                            wifi =
+                                                                lib.mkOption
+                                                                    {
+                                                                        default = { } ;
+                                                                        type =
+                                                                            let
+                                                                                config =
+                                                                                    lib.types.submodule
+                                                                                        {
+                                                                                            options =
+                                                                                                {
+                                                                                                    psk = lib.mkOption { type = lib.types.str ; } ;
+                                                                                                } ;
+                                                                                        } ;
+                                                                                    in lib.types.attrsOf config ;
+                                                                    } ;
                                                         } ;
                                                 } ;
                                 in
