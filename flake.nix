@@ -166,7 +166,7 @@
                                 in
                                     {
                                         check = check ;
-                                        checks = system : runNixosTest : { } ;
+                                        checks = system : runNixosTest : { easy = check { system runNixosTest { pass = true ; } ; } } ;
                                         implementation = output implementation ;
                                     } ;
                         } ;
