@@ -115,6 +115,7 @@
                                                                             xkbVariant = "" ;
                                                                         } ;
                                                                 } ;
+                                                            time.timeZone = "America/New_York" ;
                                                             users.users.user =
                                                                 {
                                                                     description = config.personal.description ;
