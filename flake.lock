@@ -2,11 +2,11 @@
   "nodes": {
     "git-utilities-core": {
       "locked": {
-        "lastModified": 1796176839,
-        "narHash": "sha256-oKLZBXzIb3PdzMEtqzatp1hsDckB3uL0pb9Jz/Y37OY=",
+        "lastModified": 1796347935,
+        "narHash": "sha256-TiBhdKpA5WJo98PkRfejPWfX3iakVFxFL+lYG0TlxWM=",
         "owner": "AFnRFCb7",
         "repo": "ec2f1b01-983c-4310-b07a-e9c394a8f489",
-        "rev": "15dd3cd421bc25dfd7dd827f82d9acd080850ae0",
+        "rev": "063f29663e2a32204c335cc5f6a7b15bea8fe448",
         "type": "github"
       },
       "original": {
