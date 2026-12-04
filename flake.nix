@@ -1,4 +1,4 @@
- # 9f28697c-3d33-46fc-9247-4ac011f38b6f
+ # e4694379-d169-4d7a-afbb-49bca90f0034
 {
     inputs =
         {
@@ -166,7 +166,7 @@
                                 in
                                     {
                                         check = check ;
-                                        checks = system : runNixosTest : { easy = check system runNixosTest { pass = true ; } ; } ;
+                                        checks = system : runNixosTest : { easy = check system runNixosTest { pass = false ; } ; } ;
                                         implementation = output implementation ;
                                     } ;
                         } ;
