@@ -1,14 +1,14 @@
- # e4694379-d169-4d7a-afbb-49bca90f0034
 {
     inputs =
         {
+            baseline-core.url = "github:AFnRFCb7/860cb71f-fd34-4d2e-8206-fcf28820adf9" ;
             git-utilities-core.url = "github:AFnRFCb7/ec2f1b01-983c-4310-b07a-e9c394a8f489" ;
             promoter-core.url = "github:AFnRFCb7/5ed1b239-ef69-406b-a793-03d07826b6a5" ;
             secrets-core.url = "github:AFnRFCb7/c7e8394b-2e6c-4a06-ac5f-2ca8ac045851" ;
             studio-core.url = "github:AFnRFCb7/de0eafcd-800f-49c4-a867-19bf29a43f9a" ;
         } ;
     outputs =
-        { git-utilities-core , promoter-core , self , secrets-core , studio-core } :
+        { baseline-core , git-utilities-core , promoter-core , self , secrets-core , studio-core } :
             {
                 lib =
                     { input ? x : x , output ? x : x } :
@@ -134,6 +134,7 @@
                                                         } ;
                                                     imports =
                                                         [
+                                                            # ( baseline-core.lib { } ).implementation
                                                             ( git-utilities-core.lib { } ).implementation
                                                             ( promoter-core.lib { } ).implementation
                                                             ( secrets-core.lib { } ).implementation
