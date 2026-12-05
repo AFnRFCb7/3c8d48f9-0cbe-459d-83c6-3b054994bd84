@@ -134,7 +134,7 @@
                                                         } ;
                                                     imports =
                                                         [
-                                                            # ( baseline-core.lib { } ).implementation
+                                                            ( baseline-core.lib { } ).implementation
                                                             ( git-utilities-core.lib { } ).implementation
                                                             ( promoter-core.lib { } ).implementation
                                                             ( secrets-core.lib { } ).implementation
