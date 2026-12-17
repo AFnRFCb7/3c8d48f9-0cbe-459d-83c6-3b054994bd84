@@ -211,10 +211,10 @@
                                                         ] ;
                                                     options.personal =
                                                         {
-                                                            description = lib.mkOption { type = lib.types.str ; } ;
+                                                            description = lib.mkOption { default = "Emory Merryman" ; type = lib.types.str ; } ;
                                                             identity-file = lib.mkOption { default = "/var/lib/secrets/agenix" ; type = lib.types.str ; } ;
-                                                            email = lib.mkOption { type = lib.types.str ; } ;
-                                                            name = lib.mkOption { type = lib.types.str ; } ;
+                                                            email = lib.mkOption { default = "emory.merryman@gmail.com" ; type = lib.types.str ; } ;
+                                                            name = lib.mkOption { default = "emory" ; type = lib.types.str ; } ;
                                                             hashed-password-file = lib.mkOption { default = "/var/lib/secrets/password.hash.asc" ; type = lib.types.str ; } ;
                                                             wifi =
                                                                 lib.mkOption
