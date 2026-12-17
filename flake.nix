@@ -212,6 +212,7 @@
                                                                     packages =
                                                                         [
                                                                             config.studio.packages.idea
+                                                                            pkgs.git
                                                                         ] ;
                                                                 } ;
                                                         } ;
