@@ -2,10 +2,11 @@
     inputs =
         {
             bootstrap.url = "github:AFnRFCb7/860cb71f-fd34-4d2e-8206-fcf28820adf9" ;
+            sequential.url = "github:AFnRFCb7/404a4e0b-3126-4dcc-a59b-5590bc5917f6" ;
             studio.url = "github:AFnRFCb7/de0eafcd-800f-49c4-a867-19bf29a43f9a" ;
         } ;
     outputs =
-        { bootstrap , self , studio } :
+        { bootstrap , self , sequential , studio } :
             {
                 lib =
                     { input ? x : x , output ? x : x } :
@@ -190,10 +191,21 @@
                                                                                     remotes.origin = "git@github.com:AFnRFCb7/75785aa4-b09d-4224-92b3-f4ac9616efa2.git" ;
                                                                                 } ;
                                                                         } ;
+                                                            systemd.services.sequential-setup =
+                                                                {
+                                                                    before = [ "multi-user.target" ] ;
+                                                                    serviceConfig =
+                                                                        {
+                                                                            Type = "oneshot" ;
+                                                                            ExecStart = "${ config.sequential.packages.setup }/bin/setup" ;
+                                                                            RemainAfterExit = true ;
+                                                                        } ;
+                                                                    wantedBy = [ "multi-user.target" ] ;
+                                                                } ;
                                                             users.users.user =
                                                                 {
                                                                     description = config.personal.description ;
-                                                                    extraGroups = [ "wheel" ] ;
+                                                                    extraGroups = [ "sequential" "wheel" ] ;
                                                                     hashedPasswordFile = config.personal.hashed-password-file ;
                                                                     isNormalUser = true ;
                                                                     name = config.personal.name ;
