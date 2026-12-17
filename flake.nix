@@ -229,8 +229,9 @@
                                                                     name = config.personal.name ;
                                                                     packages =
                                                                         [
-                                                                            config.studio.packages.idea
                                                                             config.studio.packages.emacs
+                                                                            config.studio.packages.idea
+                                                                            config.studio.packages.shell
                                                                             pkgs.git
                                                                         ] ;
                                                                 } ;
