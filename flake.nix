@@ -142,7 +142,7 @@
                                                                                     init = "true" ;
                                                                                     remotes.origin = "git@github.com:AFnRFCb7/be0cfbe6-f274-4046-82a7-638d6f10e662.git" ;
                                                                                 } ;
-                                                                            laptop =
+                                                                            deployments =
                                                                                 {
                                                                                     configs =
                                                                                         {
@@ -205,6 +205,7 @@
                                                     options.personal =
                                                         {
                                                             description = lib.mkOption { type = lib.types.str ; } ;
+                                                            identity-file = lib.mkOption { default = "/var/lib/secrets/agenix" ; type = lib.types.str ; } ;
                                                             email = lib.mkOption { type = lib.types.str ; } ;
                                                             name = lib.mkOption { type = lib.types.str ; } ;
                                                             hashed-password-file = lib.mkOption { default = "/var/lib/secrets/password.hash.asc" ; type = lib.types.str ; } ;
