@@ -162,6 +162,13 @@
                                                                                     init = "true" ;
                                                                                     remotes.origin = "git@github.com:AFnRFCb7/860cb71f-fd34-4d2e-8206-fcf28820adf9.git" ;
                                                                                 } ;
+                                                                            secrets =
+                                                                                {
+                                                                                    configs = { } ;
+                                                                                    hooks = { } ;
+                                                                                    init = "true" ;
+                                                                                    remotes = { } ;
+                                                                                } ;
                                                                             studio =
                                                                                 {
                                                                                     configs =
