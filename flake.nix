@@ -17,19 +17,37 @@
                                         {
                                             name = "personal-machine" ;
                                             nodes.client =
-                                                { ... } :
+                                                { pkgs , ... } :
                                                     {
-                                                        config.personal =
+                                                        config =
                                                             {
-                                                                description = "test user" ;
-                                                                email = "personal@personal" ;
-                                                                name = "personal" ;
+                                                                environment.systemPackages =
+                                                                    [
+                                                                        (
+                                                                            pkgs.writeShellApplication
+                                                                                {
+                                                                                    name = "check" ;
+                                                                                    runtimeInputs = [ pkgs.coreutils ] ;
+                                                                                    text =
+                                                                                        ''
+                                                                                            getent passwd personal
+                                                                                        '' ;
+                                                                                }
+                                                                        )
+                                                                    ] ;
+                                                                personal =
+                                                                    {
+                                                                        description = "test user" ;
+                                                                        email = "personal@personal" ;
+                                                                        name = "personal" ;
+                                                                    } ;
                                                             } ;
                                                         imports = [ implementation ] ;
                                                     } ;
                                             testScript =
                                                 ''
                                                     client.wait_for_unit("multi-user.target")
+                                                    client.succeed("check")
                                                 '' ;
                                         } ;
                             implementation =
