@@ -1,7 +1,7 @@
 {
     inputs =
         {
-            bootstrap.url = "github:AFnRFCb7/860cb71f-fd34-4d2e-8206-fcf28820adf9" ;
+            bootstrap.url = "github:AFnRFCb7/be0cfbe6-f274-4046-82a7-638d6f10e662" ;
             sequential.url = "github:AFnRFCb7/404a4e0b-3126-4dcc-a59b-5590bc5917f6" ;
             studio.url = "github:AFnRFCb7/de0eafcd-800f-49c4-a867-19bf29a43f9a" ;
         } ;
