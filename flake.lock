@@ -1,0 +1,146 @@
+{
+  "nodes": {
+    "bootstrap": {
+      "inputs": {
+        "sequential": "sequential",
+        "write-lazy-shell-application": "write-lazy-shell-application"
+      },
+      "locked": {
+        "lastModified": 1797471502,
+        "narHash": "sha256-PIkDMY/19qDLAPi6YK0+Vxy6ATqSgn/KBzcOC7m38+k=",
+        "owner": "AFnRFCb7",
+        "repo": "be0cfbe6-f274-4046-82a7-638d6f10e662",
+        "rev": "22782df394151da933320cae1ce5aa73db3d126b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "be0cfbe6-f274-4046-82a7-638d6f10e662",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "bootstrap": "bootstrap",
+        "sequential": "sequential_3",
+        "studio": "studio"
+      }
+    },
+    "sequential": {
+      "locked": {
+        "lastModified": 1797087398,
+        "narHash": "sha256-8qXGtQuBeEaamOnVZhKem6puq2bFGFMct0GAk3yWvB0=",
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "rev": "6fe514ebb3268c339b32a0a075d1b008609bda24",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "type": "github"
+      }
+    },
+    "sequential_2": {
+      "locked": {
+        "lastModified": 1797087398,
+        "narHash": "sha256-8qXGtQuBeEaamOnVZhKem6puq2bFGFMct0GAk3yWvB0=",
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "rev": "6fe514ebb3268c339b32a0a075d1b008609bda24",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "type": "github"
+      }
+    },
+    "sequential_3": {
+      "locked": {
+        "lastModified": 1797087398,
+        "narHash": "sha256-8qXGtQuBeEaamOnVZhKem6puq2bFGFMct0GAk3yWvB0=",
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "rev": "6fe514ebb3268c339b32a0a075d1b008609bda24",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "type": "github"
+      }
+    },
+    "sequential_4": {
+      "locked": {
+        "lastModified": 1797087398,
+        "narHash": "sha256-8qXGtQuBeEaamOnVZhKem6puq2bFGFMct0GAk3yWvB0=",
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "rev": "6fe514ebb3268c339b32a0a075d1b008609bda24",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "404a4e0b-3126-4dcc-a59b-5590bc5917f6",
+        "type": "github"
+      }
+    },
+    "studio": {
+      "inputs": {
+        "write-lazy-shell-application": "write-lazy-shell-application_2"
+      },
+      "locked": {
+        "lastModified": 1797525936,
+        "narHash": "sha256-9VYbY/DWTV//dRi69goDFj+jkAar7PP7uQoRiN4hVyA=",
+        "owner": "AFnRFCb7",
+        "repo": "de0eafcd-800f-49c4-a867-19bf29a43f9a",
+        "rev": "207107f7ace93d21973d14990b6030ad54dda8f0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "de0eafcd-800f-49c4-a867-19bf29a43f9a",
+        "type": "github"
+      }
+    },
+    "write-lazy-shell-application": {
+      "inputs": {
+        "sequential": "sequential_2"
+      },
+      "locked": {
+        "lastModified": 1797450151,
+        "narHash": "sha256-VT24U6dxKGDWRESZGePRaOOj0YoHPKFilUnX4JRXdSI=",
+        "owner": "AFnRFCb7",
+        "repo": "75785aa4-b09d-4224-92b3-f4ac9616efa2",
+        "rev": "ddf99d83592053422e57bede646b37a3f444bcce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "75785aa4-b09d-4224-92b3-f4ac9616efa2",
+        "type": "github"
+      }
+    },
+    "write-lazy-shell-application_2": {
+      "inputs": {
+        "sequential": "sequential_4"
+      },
+      "locked": {
+        "lastModified": 1797450151,
+        "narHash": "sha256-VT24U6dxKGDWRESZGePRaOOj0YoHPKFilUnX4JRXdSI=",
+        "owner": "AFnRFCb7",
+        "repo": "75785aa4-b09d-4224-92b3-f4ac9616efa2",
+        "rev": "ddf99d83592053422e57bede646b37a3f444bcce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AFnRFCb7",
+        "repo": "75785aa4-b09d-4224-92b3-f4ac9616efa2",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
