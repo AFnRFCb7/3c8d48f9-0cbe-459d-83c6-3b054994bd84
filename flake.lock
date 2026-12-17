@@ -125,11 +125,11 @@
         "write-lazy-shell-application": "write-lazy-shell-application_3"
       },
       "locked": {
-        "lastModified": 1797519733,
-        "narHash": "sha256-6ImGqu9d16PKCGk1glNpwpn+4y2uEr6c3uUU2yZsLS4=",
+        "lastModified": 1797519895,
+        "narHash": "sha256-fZiKasbc0CfwYnGz5uE84YEW4ge444cIEhsXUTSLOKE=",
         "owner": "AFnRFCb7",
         "repo": "de0eafcd-800f-49c4-a867-19bf29a43f9a",
-        "rev": "2d1100227b52b94df8e858fff82b733eb8614b40",
+        "rev": "2560c378c17b99b0de187720f2125d10059082ee",
         "type": "github"
       },
       "original": {
