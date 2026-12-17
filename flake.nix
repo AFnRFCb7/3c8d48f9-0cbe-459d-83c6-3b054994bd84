@@ -197,7 +197,7 @@
                                                                     serviceConfig =
                                                                         {
                                                                             Type = "oneshot" ;
-                                                                            ExecStart = "${ config.sequential.packages.setup }/bin/setup" ;
+                                                                            ExecStart = "${ config.sequential.packages.setup }/bin/sequential" ;
                                                                             RemainAfterExit = true ;
                                                                         } ;
                                                                     wantedBy = [ "multi-user.target" ] ;
